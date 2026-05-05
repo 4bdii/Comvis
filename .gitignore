@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+
+dataset/
+dataset_cropped/
+dataset_final/
+model_pipeline/
+
+*.h5
+*.pt
+*.pth
+*.onnx
